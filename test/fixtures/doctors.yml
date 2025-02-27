@@ -1,0 +1,27 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  first_name: MyString
+  middle_name: MyString
+  last_name: MyString
+  photo: MyText
+  dob: 2025-02-27
+  contect_number: 1
+  email: MyText
+  nationality: MyString
+  gender: MyString
+  qualifications: MyString
+  experience: MyString
+
+two:
+  first_name: MyString
+  middle_name: MyString
+  last_name: MyString
+  photo: MyText
+  dob: 2025-02-27
+  contect_number: 1
+  email: MyText
+  nationality: MyString
+  gender: MyString
+  qualifications: MyString
+  experience: MyString
